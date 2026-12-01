@@ -6,6 +6,8 @@ This is the NUCLEO-H5E5ZJ flight-computer application. See [H533RE bench tests](
 
 STM32CubeMX-generated initialization and board-support code are in C. Handwritten application code uses C++.
 
+For a C-only project, right-click the project in CubeIDE and choose **Convert to C++** when adding your first `.cpp` file.
+
 ## Development Tools
 
 The current project uses:
@@ -17,6 +19,7 @@ The current project uses:
 - X-CUBE-FREERTOS, providing FreeRTOS with the CMSIS-RTOS2 API
 
 STM32CubeIDE is used to build and debug the firmware. STM32CubeMX is used to configure peripherals and regenerate initialization code.
+Its Clock Configuration tab also lets you set the system and bus clocks and check the clock frequencies feeding the peripherals.
 
 ## Building
 

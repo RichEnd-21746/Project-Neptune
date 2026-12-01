@@ -10,4 +10,6 @@ The [sensor driver list](docs/sensor-drivers.md) contains the source links and r
 
 See [H533RE bench tests](bench-tests/README.md) for the bench board configuration.
 
+See the [STM32 firmware workflow](docs/firmware-workflow.md) for Git, building, debugging and bench testing.
+
 Avionics architecture and connection notes go in `docs` within this folder. Repository-wide documentation stays in the root `docs` folder.
