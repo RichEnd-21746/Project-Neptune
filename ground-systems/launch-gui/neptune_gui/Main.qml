@@ -9,10 +9,10 @@ Window {
 
     Button {
         id: bigredbutton
-        text: "Click Me"
+        text: "Launch"
         display: AbstractButton.TextOnly
         anchors.centerIn: parent
-        onClicked: Backend_object.say_hello()
+        onClicked: Backend_object.say_launch()
         enabled: Backend_object.ready
     }
 

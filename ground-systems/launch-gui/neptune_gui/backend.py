@@ -1,8 +1,4 @@
-import sys
-from PySide6.QtWidgets import QApplication, QPushButton
 from PySide6.QtCore import Slot, QObject, Signal, Property
-from PySide6.QtGui import QGuiApplication
-
 
 class Backend(QObject):
 
@@ -18,7 +14,7 @@ class Backend(QObject):
         self._ready = False
 
 
-    # vibe coded: exposes the status of readiness as a boolean element
+    # exposes the status of readiness as a boolean element
     @Property(bool, notify = readyChanged)
     def ready(self):
             return self._ready
